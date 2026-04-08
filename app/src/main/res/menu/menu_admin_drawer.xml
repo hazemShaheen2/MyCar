@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_admin_home"
+            android:title="لوحة التحكم"
+            android:icon="@drawable/ic_user"/>
+
+        <item
+            android:id="@+id/nav_profile"
+            android:title="الملف الشخصي"
+            android:icon="@drawable/ic_user"/>
+
+        <item
+            android:id="@+id/nav_settings"
+            android:title="الإعدادات"
+            android:icon="@drawable/ic_user"/>
+    </group>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="تسجيل الخروج"
+        android:icon="@drawable/ic_user"/>
+</menu>

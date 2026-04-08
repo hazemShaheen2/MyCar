@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="فلترة متقدمة"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#2B2B2B" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="السعر (₪)"
+            android:layout_marginTop="14dp"
+            android:textColor="#444"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvPriceRange"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 - 500"
+            android:textColor="#666"
+            android:layout_marginTop="6dp" />
+
+
+        <TextView
+            android:id="@+id/tvMinLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الحد الأدنى: 0"
+            android:textColor="#666"
+            android:layout_marginTop="10dp" />
+
+        <SeekBar
+            android:id="@+id/sbMinPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="500" />
+
+
+        <TextView
+            android:id="@+id/tvMaxLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الحد الأعلى: 500"
+            android:textColor="#666"
+            android:layout_marginTop="10dp" />
+
+        <SeekBar
+            android:id="@+id/sbMaxPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="500"
+            android:progress="500" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="سنة الصنع (اختياري)"
+            android:layout_marginTop="14dp"
+            android:textColor="#444"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etYear"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="مثال: 2020"
+            android:inputType="number"
+            android:background="@drawable/bg_input_white"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عدد الركاب (اختياري)"
+            android:layout_marginTop="14dp"
+            android:textColor="#444"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etSeats"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="مثال: 5"
+            android:inputType="number"
+            android:background="@drawable/bg_input_white"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ناقل الحركة (اختياري)"
+            android:layout_marginTop="14dp"
+            android:textColor="#444"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/actTransmission"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="اختر"
+            android:background="@drawable/bg_input_white"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="نوع الوقود (اختياري)"
+            android:layout_marginTop="14dp"
+            android:textColor="#444"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/actFuel"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="اختر"
+            android:background="@drawable/bg_input_white"
+            android:padding="12dp"
+            android:layout_marginTop="8dp" />
+
+
+        <CheckBox
+            android:id="@+id/cbAvailableOnly"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="المتاح فقط"
+            android:buttonTint="#E3B65C"
+            android:textColor="#2B2B2B"
+            android:layout_marginTop="14dp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="18dp">
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:text="إعادة"
+                android:background="@drawable/bg_gray_button"
+                android:textColor="#2B2B2B" />
+
+            <Button
+                android:id="@+id/btnApply"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:text="تطبيق"
+                android:background="@drawable/bg_gold_button"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

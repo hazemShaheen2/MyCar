@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="MyCar.DaySelected"
+        parent="Widget.MaterialComponents.MaterialCalendar.Day.Selected">
+
+        <item name="itemFillColor">#E3B65C</item>
+        <item name="itemTextColor">#FFFFFF</item>
+    </style>
+
+    <style name="MyCar.DayToday"
+        parent="Widget.MaterialComponents.MaterialCalendar.Day.Today">
+
+        <item name="itemStrokeColor">#E3B65C</item>
+        <item name="itemStrokeWidth">2dp</item>
+    </style>
+
+
+</resources>

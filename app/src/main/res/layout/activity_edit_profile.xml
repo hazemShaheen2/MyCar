@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl">
+
+
+    <ImageView
+        android:id="@+id/bg"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/car_baackground"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <View
+        android:id="@+id/overlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="#B3593C1E"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:padding="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="تعديل البيانات"
+                android:textColor="#E3B65C"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="18dp"/>
+
+
+            <ImageView
+                android:id="@+id/imgPreview"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:src="@drawable/ic_user"
+                android:padding="12dp"
+                android:background="@drawable/bg_input_white"
+                android:scaleType="centerCrop"/>
+
+
+            <Button
+                android:id="@+id/btnPickImage"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:text="اختيار صورة"
+                android:textColor="#2B2B2B"
+                android:background="@drawable/bg_input_white"/>
+
+
+            <EditText
+                android:id="@+id/etUsername"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="14dp"
+                android:hint="الاسم"
+                android:background="@drawable/bg_input_white"
+                android:padding="14dp"
+                android:textColor="#2B2B2B"
+                android:textColorHint="#7A7A7A"
+                android:inputType="textPersonName"/>
+
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:hint="البريد الإلكتروني"
+                android:background="@drawable/bg_input_white"
+                android:padding="14dp"
+                android:textColor="#2B2B2B"
+                android:textColorHint="#7A7A7A"
+                android:inputType="textEmailAddress"/>
+
+
+            <EditText
+                android:id="@+id/etPhone"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:hint="رقم الهاتف"
+                android:background="@drawable/bg_input_white"
+                android:padding="14dp"
+                android:textColor="#2B2B2B"
+                android:textColorHint="#7A7A7A"
+                android:inputType="phone"/>
+
+
+            <EditText
+                android:id="@+id/etNationalId"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:hint="رقم الهوية"
+                android:background="@drawable/bg_input_white"
+                android:padding="14dp"
+                android:textColor="#2B2B2B"
+                android:textColorHint="#7A7A7A"
+                android:inputType="text"/>
+
+
+            <EditText
+                android:id="@+id/etCity"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:hint="المدينة"
+                android:background="@drawable/bg_input_white"
+                android:padding="14dp"
+                android:textColor="#2B2B2B"
+                android:textColorHint="#7A7A7A"
+                android:inputType="text"/>
+
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="18dp"
+                android:text="حفظ التعديلات"
+                android:textColor="@android:color/white"
+                android:background="@drawable/bg_gold_button"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="16dp"/>
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
